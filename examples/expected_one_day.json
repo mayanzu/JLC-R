@@ -1,0 +1,43 @@
+{
+  "inputs": {
+    "algorithm": "JLC-R",
+    "implementation_id": "JLC-R-SOURCE-SPATIAL-20261106",
+    "seed": 1320352547,
+    "days": 1,
+    "supply": 1.0,
+    "source_protection": "spatial",
+    "weather_sha256": null
+  },
+  "integer_arrays": {
+    "age": {
+      "shape": [
+        96,
+        100
+      ],
+      "dtype": "uint8",
+      "sha256": "1866c8f640435b9ecf95c0ab8ec0d589cb3d5325764583bd4cbb0d56ebf06b6a"
+    },
+    "sample_status": {
+      "shape": [
+        9600
+      ],
+      "dtype": "uint8",
+      "sha256": "fcdfff6785179ee077034f2fc5da8b17e6779cfc7ed96ab303f1c6a269d3ba5e"
+    },
+    "longest_nonfresh_gap_rounds": {
+      "shape": [
+        100
+      ],
+      "dtype": "int64",
+      "sha256": "182779625751bf296515e04b5ab9a9b00a2fceb448fcdadbb1d1d57ab773d67e"
+    }
+  },
+  "metrics": {
+    "coverage_pct": 87.76041666666666,
+    "source_coverage_p5_pct": 64.53125,
+    "far_coverage_pct": 84.09552845528455,
+    "longest_nonfresh_gap_p95_h": 2.75,
+    "consumed_j": 179.32703952457044,
+    "harvested_j": 317.8352472140452
+  }
+}
