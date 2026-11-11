@@ -33,6 +33,12 @@ The output directory must be new and outside the repository. It contains `run.js
 
 Use `--days 14` for a longer run. `python -B run.py --help` lists the source-admission modes and other options. By default, the runner creates synthetic irradiance. A 15-minute irradiance CSV can be supplied with `--weather`: its second column contains finite, nonnegative GHI values in W/m², with rows for warm-up, the requested simulation period, and the forecast tail.
 
+## Manuscript results reproduction
+
+The [versioned manuscript evidence release](https://github.com/mayanzu/JLC-R/releases/tag/v2026.11.11-paper-evidence) contains the reviewer tools and two separately archived evidence bundles for the manuscript comparisons, follow-up planning, duration and CC2420 analyses, and farm/SCAN replays. Download all three ZIPs and follow the release instructions and the reviewer guide in the tools archive.
+
+The default workflow reproduces numerical results from retained records and checks selected manuscript values; it does not automatically rerun the full network simulations or rebuild ns-3. The evidence archives retain their third-party data attribution and applicable licences.
+
 ## Files
 
 | Path | Purpose |
