@@ -35,9 +35,12 @@ Use `--days 14` for a longer run. `python -B run.py --help` lists the source-adm
 
 ## Manuscript results reproduction
 
-The [versioned manuscript evidence release](https://github.com/mayanzu/JLC-R/releases/tag/v2026.11.11-paper-evidence) contains the reviewer tools and two separately archived evidence bundles for the manuscript comparisons, follow-up planning, duration and CC2420 analyses, and farm/SCAN replays. Download all three ZIPs and follow the release instructions and the reviewer guide in the tools archive.
+Full multi-regime simulation drivers, MILP optimality-gap scripts, and archived empirical evidence are maintained in the unified [v1.0.0 manuscript evidence release](https://github.com/mayanzu/JLC-R/releases/tag/v1.0.0) so that the `main` branch stays a minimal, self-contained algorithm package:
 
-The default workflow reproduces numerical results from retained records and checks selected manuscript values; it does not automatically rerun the full network simulations or rebuild ns-3. The evidence archives retain their third-party data attribution and applicable licences.
+- **`jlc-r-multiregime-evidence-20261227.zip`** (SHA-256 `d64a94ae1f8a96bbc9d939385a48ac14f9db595e91b1c87f98b9f6ad7a723443`): Portable multi-regime simulation drivers (40-ms five-fragment, 20-ms 100-B single-frame, expanded 20-ms baselines, and mechanism diagnostics), 240 exact 96-round integer MILP optimality-gap scripts and records, real-world Trace A/B replay summaries, figure scripts, auxiliary baseline host modules, and a 2-second offline verifier (`python -B scripts/verify_evidence.py`).
+- **`jlc-r-reviewer-tools-20261111.zip`**, **`jlc-r-comparisons-20261106.zip`**, and **`JLCR_followup_evidence_20261108_224445.zip`**: Reviewer verification tools and archived evidence bundles for the frozen 20-ms primary comparisons, follow-up planning, 40/80-ms CC2420 sweeps, ns-3.41 link-layer episodes, and original NOAA SURFRAD / farm / USDA SCAN inputs.
+
+The default verification workflows reproduce numerical results from retained records and check selected manuscript values without automatically rerunning full network matrices or rebuilding ns-3. All evidence archives retain their third-party data attribution and applicable licences.
 
 ## Files
 
